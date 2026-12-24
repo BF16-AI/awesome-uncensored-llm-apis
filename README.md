@@ -53,7 +53,7 @@ Pick a provider based on the actual bottleneck in your workflow rather than mark
 
 ## Verified `bf16.ai` Live Model Catalog (11 Endpoints)
 
-Queried live from [`GET https://api.bf16.ai/v1/models`](https://api.bf16.ai/v1/models) (and cross-checked with [`https://bf16.ai/pricing`](https://bf16.ai/pricing)) on **2026-12-20**.
+Queried live from [`GET https://api.bf16.ai/v1/models`](https://api.bf16.ai/v1/models) (and cross-checked with [`https://bf16.ai/pricing`](https://bf16.ai/pricing)) on **2026-12-24**.
 
 - **OpenAI Base URL:** `https://api.bf16.ai/v1` (`/v1/chat/completions`, `/v1/responses`)
 - **Anthropic Base URL:** `https://api.bf16.ai` (`/v1/messages`, no `/v1` suffix)
@@ -67,7 +67,7 @@ Queried live from [`GET https://api.bf16.ai/v1/models`](https://api.bf16.ai/v1/m
 | `deepseek/deepseek-v4.1-flash-uncensored-fast` | DeepSeek V4.1 Flash 1214 Fast (Uncensored) | `1,048,576` / `131,072` | Text + Vision → Text · Reasoning, Tools, JSON Schema | MIT | — | `$0.28` / `$0.055` / `$1.12` |
 | `zai-org/glm-5.3-flash-uncensored` | GLM-5.3 Flash Vision (Uncensored) | `1,048,576` / `131,072` | Text + Vision → Text · Reasoning, Tools, JSON Schema | MIT | — | `$0.30` / `$0.065` / `$1.12` |
 | `zai-org/glm-5.3-uncensored` | GLM-5.3 Flagship (Uncensored) | `1,048,576` / `131,072` | Text → Text · Reasoning, Tools, JSON Schema | GLM-5.3 License | — | `$1.35` / `$0.25` / `$4.20` |
-| `zai-org/glm-5.4-uncensored` | GLM-5.4 (Uncensored) | `1,048,576` / `131,072` | Text + Vision → Text · Reasoning, Tools, JSON Schema · slower output than GLM-5.3 | GLM-5.4 License | — | `$2.00` / `$0.28` / `$4.40` |
+| `zai-org/glm-5.4-uncensored` | GLM-5.4 (Uncensored) | `1,048,576` / `131,072` | Text + Vision → Text · Reasoning, Tools, JSON Schema · slower output than GLM-5.3 | GLM-5.4 License | `100` | `$2.00` / `$0.28` / `$4.40` |
 | `moonshotai/kimi-k3.1-pro-uncensored` | Kimi K3.1 Pro (Uncensored) | `1,048,576` / `131,072` | Text + Vision → Text · Reasoning, Tools, JSON Schema | Kimi K3.1-Pro License | — | `$1.95` / `$0.28` / `$6.90` |
 
 ### Smart Router Endpoints (4 Endpoints)
