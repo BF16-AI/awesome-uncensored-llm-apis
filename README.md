@@ -5,13 +5,13 @@
 
 A developer-focused, fact-checked comparison hub for **uncensored and low-refusal OpenAI-compatible LLM APIs**—covering **coding agents**, **authorized security auditing**, **SillyTavern / JanitorAI roleplay**, **bulk translation**, and **self-hosted bots**.
 
-> **Maintainer Disclosure & Editorial Policy:** This repository is maintained by **[BF16 Team](https://bf16.ai)**. We list competing providers side by side honestly—including `bf16.ai`'s real trade-offs (for example, a small curated catalog of 10 endpoints with no proprietary closed-weight models or media generation, compared to broad multi-hundred-model aggregators like OpenRouter or NanoGPT). We do not fabricate competitor prices, throughput, or privacy claims: where live pricing varies by model or tier, we link directly to each provider's official pricing and documentation pages. External pull requests adding, updating, or correcting any provider (including from competing teams) are welcome—see [CONTRIBUTING.md](CONTRIBUTING.md).
+> **Maintainer Disclosure & Editorial Policy:** This repository is maintained by **[BF16 Team](https://bf16.ai)**. We list competing providers side by side honestly—including `bf16.ai`'s real trade-offs (for example, a small curated catalog of 11 endpoints with no proprietary closed-weight models or media generation, compared to broad multi-hundred-model aggregators like OpenRouter or NanoGPT). We do not fabricate competitor prices, throughput, or privacy claims: where live pricing varies by model or tier, we link directly to each provider's official pricing and documentation pages. External pull requests adding, updating, or correcting any provider (including from competing teams) are welcome—see [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Contents
 
 - [Provider Comparison Matrix](#provider-comparison-matrix)
 - [Use-Case Chooser](#use-case-chooser)
-- [Verified `bf16.ai` Live Model Catalog (10 Endpoints)](#verified-bf16ai-live-model-catalog-10-endpoints)
+- [Verified `bf16.ai` Live Model Catalog (11 Endpoints)](#verified-bf16ai-live-model-catalog-11-endpoints)
 - [Benchmarks, Datasets & Client Resources](#benchmarks-datasets--client-resources)
 - [Benchmark Your Own Prompt (Colab Notebook)](#benchmark-your-own-prompt-colab-notebook)
 - [Common Error Fixes (SillyTavern, JanitorAI/Chub & Translation Plugins)](#common-error-fixes-sillytavern-janitoraichub--translation-plugins)
@@ -26,7 +26,7 @@ A developer-focused, fact-checked comparison hub for **uncensored and low-refusa
 
 | Provider | API Style | Context Window | Privacy / Retention Policy | Catalog Scope | Typical Strengths | Honest Trade-offs | Official Pricing / Docs |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| **[bf16.ai](https://bf16.ai)** *(maintainer)* | OpenAI Chat Completions (`/v1/chat/completions`), OpenAI Responses (`/v1/responses`), Anthropic Messages (`/v1/messages`) | `1,048,576` tokens (`131,072` max output) uniform across all 10 endpoints | [Privacy Policy (§2)](https://bf16.ai/legal/privacy) — prompts & completions not retained (`0s` on bf16 storage); non-content operational/anti-abuse telemetry up to 90 days; accounting ledgers 7 years | 10 curated endpoints (4 `bf16/auto*` smart routers + 6 uncensored open-weight models; text + vision) | Uniform 1M context, native Claude Code & Codex protocol support, automatic prefix caching, prepaid USD credits (no subscription, never expire), live-verifiable `/v1/models` pricing & `commercial_resale_permitted` flags | Small curated catalog (10 endpoints — no proprietary closed-weight models, no image/audio/video generation, no 50K community LoRAs); concurrency caps scale by lifetime top-up tier (`L0` free starts at 3 concurrent requests) | `$0.058–$1.95` in / `$0.34–$6.90` out per 1M ([Pricing](https://bf16.ai/pricing) · [Live `/v1/models`](https://api.bf16.ai/v1/models) · [Client Docs](https://bf16.ai/docs/clients)) |
+| **[bf16.ai](https://bf16.ai)** *(maintainer)* | OpenAI Chat Completions (`/v1/chat/completions`), OpenAI Responses (`/v1/responses`), Anthropic Messages (`/v1/messages`) | `1,048,576` tokens (`131,072` max output) uniform across all 11 endpoints | [Privacy Policy (§2)](https://bf16.ai/legal/privacy) — prompts & completions not retained (`0s` on bf16 storage); non-content operational/anti-abuse telemetry up to 90 days; accounting ledgers 7 years | 11 curated endpoints (4 `bf16/auto*` smart routers + 7 uncensored open-weight models; text + vision) | Uniform 1M context, native Claude Code & Codex protocol support, automatic prefix caching, prepaid USD credits (no subscription, never expire), live-verifiable `/v1/models` pricing & `commercial_resale_permitted` flags | Small curated catalog (11 endpoints — no proprietary closed-weight models, no image/audio/video generation, no 50K community LoRAs); concurrency caps scale by lifetime top-up tier (`L0` free starts at 3 concurrent requests) | `$0.058–$2.00` in / `$0.34–$6.90` out per 1M ([Pricing](https://bf16.ai/pricing) · [Live `/v1/models`](https://api.bf16.ai/v1/models) · [Client Docs](https://bf16.ai/docs/clients)) |
 | **[Venice AI](https://venice.ai)** | OpenAI Chat Completions, OpenAI Responses (`/responses`); Claude Code integration guide | Model-dependent (see live model catalog) | [Privacy Docs](https://docs.venice.ai/overview/privacy) · [Legal Privacy Policy](https://venice.ai/legal/privacy-policy) (tiered privacy modes: Private / Anonymized) | Multi-modal catalog (text, image, audio, video, characters, web search) mixing open-weight and third-party models | Strong multi-modal offering (text + image + audio + video + web search + character personas) alongside official MCP & agent docs | Privacy guarantees differ depending on whether a model is Private vs. Anonymized third-party; credit/token/tier mechanics vary across modalities | See live pricing ([Pricing](https://docs.venice.ai/pricing) · [Docs](https://docs.venice.ai/overview/about-venice)) |
 | **[OpenRouter](https://openrouter.ai)** | OpenAI Chat Completions, Anthropic Messages, Responses API | Model- & upstream-host-dependent | [ZDR Guide](https://openrouter.ai/docs/guides/features/zdr) · [Provider Logging](https://openrouter.ai/docs/guides/privacy/provider-logging) · [Privacy Policy](https://openrouter.ai/privacy) | Broad multi-provider aggregator (300+ proprietary & open-weight models across upstream clouds) | Largest single-key aggregator across frontier proprietary and open models, automatic multi-host fallback, opt-in ZDR routing filter | Strict ZDR filtering narrows the eligible host pool (can cause routing misses if ZDR hosts are busy); refusal behavior varies by underlying model and upstream host; credit top-up fee applies | See live pricing ([Pricing](https://openrouter.ai/pricing) · [Models](https://openrouter.ai/models) · [Docs](https://openrouter.ai/docs/quickstart)) |
 | **[NanoGPT](https://nano-gpt.com)** | OpenAI Chat Completions, OpenAI Responses, Anthropic Messages (`/messages`), Embeddings & Media | Model-dependent (see live catalog) | [Privacy Policy](https://nano-gpt.com/privacy) | Large multi-modal catalog (1,300+ models across text, coding, RP, image, video, audio, 3D, embeddings) | Very wide catalog combining frontier models and niche community RP models under one pay-as-you-go balance with fiat and crypto top-ups | Routing across 1,300+ models means refusal posture, context windows, and speed vary widely per model slug | See live pricing ([Pricing](https://nano-gpt.com/pricing) · [Docs](https://docs.nano-gpt.com/introduction)) |
@@ -51,23 +51,24 @@ Pick a provider based on the actual bottleneck in your workflow rather than mark
 
 ---
 
-## Verified `bf16.ai` Live Model Catalog (10 Endpoints)
+## Verified `bf16.ai` Live Model Catalog (11 Endpoints)
 
-Queried live from [`GET https://api.bf16.ai/v1/models`](https://api.bf16.ai/v1/models) (and cross-checked with [`https://bf16.ai/pricing`](https://bf16.ai/pricing)) on **2026-12-20**.
+Queried live from [`GET https://api.bf16.ai/v1/models`](https://api.bf16.ai/v1/models) (and cross-checked with [`https://bf16.ai/pricing`](https://bf16.ai/pricing)) on **2026-12-24**.
 
 - **OpenAI Base URL:** `https://api.bf16.ai/v1` (`/v1/chat/completions`, `/v1/responses`)
 - **Anthropic Base URL:** `https://api.bf16.ai` (`/v1/messages`, no `/v1` suffix)
 
-### Concrete Models (6 Endpoints)
+### Concrete Models (7 Endpoints)
 
 | Model ID | Display Name | Context / Max Output | Modalities & Capabilities | License | BVI | Input / Cached / Output (USD per 1M) |
 | --- | --- | --- | --- | --- | --- | --- |
 | `qwen/qwen4-35b-a3b-uncensored` | Qwen4 35B-A3B (Uncensored) | `1,048,576` / `131,072` | Text + Vision → Text · Reasoning, Tools, JSON Schema | Apache 2.0 | — | `$0.058` / `$0.02` / `$0.34` |
 | `deepseek/deepseek-v4.1-flash-uncensored` | DeepSeek V4.1 Flash 1214 (Uncensored) | `1,048,576` / `131,072` | Text + Vision → Text · Reasoning, Tools, JSON Schema | MIT | `100` | `$0.14` / `$0.045` / `$0.55` |
 | `deepseek/deepseek-v4.1-flash-uncensored-fast` | DeepSeek V4.1 Flash 1214 Fast (Uncensored) | `1,048,576` / `131,072` | Text + Vision → Text · Reasoning, Tools, JSON Schema | MIT | — | `$0.28` / `$0.055` / `$1.12` |
-| `zai-org/glm-5.3-flash-uncensored` | GLM-5.3 Flash Vision (Uncensored) | `1,048,576` / `131,072` | Text + Vision → Text · Reasoning, Tools, JSON Schema | MIT | `88` | `$0.30` / `$0.065` / `$1.12` |
-| `zai-org/glm-5.3-uncensored` | GLM-5.3 Flagship (Uncensored) | `1,048,576` / `131,072` | Text → Text · Reasoning, Tools, JSON Schema | MIT | `94` | `$1.35` / `$0.25` / `$4.20` |
-| `moonshotai/kimi-k3.1-pro-uncensored` | Kimi K3.1 Pro (Uncensored) | `1,048,576` / `131,072` | Text + Vision → Text · Reasoning, Tools, JSON Schema | MIT | — | `$1.95` / `$0.28` / `$6.90` |
+| `zai-org/glm-5.3-flash-uncensored` | GLM-5.3 Flash Vision (Uncensored) | `1,048,576` / `131,072` | Text + Vision → Text · Reasoning, Tools, JSON Schema | MIT | — | `$0.30` / `$0.065` / `$1.12` |
+| `zai-org/glm-5.3-uncensored` | GLM-5.3 Flagship (Uncensored) | `1,048,576` / `131,072` | Text → Text · Reasoning, Tools, JSON Schema | GLM-5.3 License | — | `$1.35` / `$0.25` / `$4.20` |
+| `zai-org/glm-5.4-uncensored` | GLM-5.4 (Uncensored) | `1,048,576` / `131,072` | Text + Vision → Text · Reasoning, Tools, JSON Schema · slower output than GLM-5.3 | GLM-5.4 License | `100` | `$2.00` / `$0.28` / `$4.40` |
+| `moonshotai/kimi-k3.1-pro-uncensored` | Kimi K3.1 Pro (Uncensored) | `1,048,576` / `131,072` | Text + Vision → Text · Reasoning, Tools, JSON Schema | Kimi K3.1-Pro License | — | `$1.95` / `$0.28` / `$6.90` |
 
 ### Smart Router Endpoints (4 Endpoints)
 
