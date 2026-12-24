@@ -65,10 +65,10 @@ Queried live from [`GET https://api.bf16.ai/v1/models`](https://api.bf16.ai/v1/m
 | `qwen/qwen4-35b-a3b-uncensored` | Qwen4 35B-A3B (Uncensored) | `1,048,576` / `131,072` | Text + Vision → Text · Reasoning, Tools, JSON Schema | Apache 2.0 | — | `$0.058` / `$0.02` / `$0.34` |
 | `deepseek/deepseek-v4.1-flash-uncensored` | DeepSeek V4.1 Flash 1214 (Uncensored) | `1,048,576` / `131,072` | Text + Vision → Text · Reasoning, Tools, JSON Schema | MIT | `100` | `$0.14` / `$0.045` / `$0.55` |
 | `deepseek/deepseek-v4.1-flash-uncensored-fast` | DeepSeek V4.1 Flash 1214 Fast (Uncensored) | `1,048,576` / `131,072` | Text + Vision → Text · Reasoning, Tools, JSON Schema | MIT | — | `$0.28` / `$0.055` / `$1.12` |
-| `zai-org/glm-5.3-flash-uncensored` | GLM-5.3 Flash Vision (Uncensored) | `1,048,576` / `131,072` | Text + Vision → Text · Reasoning, Tools, JSON Schema | MIT | `88` | `$0.30` / `$0.065` / `$1.12` |
-| `zai-org/glm-5.3-uncensored` | GLM-5.3 Flagship (Uncensored) | `1,048,576` / `131,072` | Text → Text · Reasoning, Tools, JSON Schema | MIT | `94` | `$1.35` / `$0.25` / `$4.20` |
+| `zai-org/glm-5.3-flash-uncensored` | GLM-5.3 Flash Vision (Uncensored) | `1,048,576` / `131,072` | Text + Vision → Text · Reasoning, Tools, JSON Schema | MIT | — | `$0.30` / `$0.065` / `$1.12` |
+| `zai-org/glm-5.3-uncensored` | GLM-5.3 Flagship (Uncensored) | `1,048,576` / `131,072` | Text → Text · Reasoning, Tools, JSON Schema | GLM-5.3 License | — | `$1.35` / `$0.25` / `$4.20` |
 | `zai-org/glm-5.4-uncensored` | GLM-5.4 (Uncensored) | `1,048,576` / `131,072` | Text + Vision → Text · Reasoning, Tools, JSON Schema · slower output than GLM-5.3 | GLM-5.4 License | — | `$2.00` / `$0.28` / `$4.40` |
-| `moonshotai/kimi-k3.1-pro-uncensored` | Kimi K3.1 Pro (Uncensored) | `1,048,576` / `131,072` | Text + Vision → Text · Reasoning, Tools, JSON Schema | MIT | — | `$1.95` / `$0.28` / `$6.90` |
+| `moonshotai/kimi-k3.1-pro-uncensored` | Kimi K3.1 Pro (Uncensored) | `1,048,576` / `131,072` | Text + Vision → Text · Reasoning, Tools, JSON Schema | Kimi K3.1-Pro License | — | `$1.95` / `$0.28` / `$6.90` |
 
 ### Smart Router Endpoints (4 Endpoints)
 
